@@ -18,7 +18,7 @@ Why did other dynasties did not unite? That never happens. Once you are in the e
 
 ## Mesopotamia
 
-City of Uruk expanded as colonies alng Tigres and Euphrates which fought each other. Eventually they achieved equilibrium because they fought but did not destroy the temples, but all the wealth was in the temple, so you can not expand and conquer.
+City of Uruk expanded as colonies along Tigres and Euphrates which fought each other. Eventually they achieved equilibrium because they fought but did not destroy the temples, but all the wealth was in the temple, so you can not expand and conquer.
 
 Umma was poor and Lugal-zage-si emerged and conquered the whole of it. Other states called for help the accadians who conquered the entire region. Now they are in equilibrium. So babylonians, assyrians, persians change each other. Then greeks who were mercenaries for persians.
 
