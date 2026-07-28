@@ -1,4 +1,4 @@
-# [Secret History #27: Empire of Evil](https://www.youtube.com/watch?v=ZPrecJHUOUs&list=PLREQ8S3NPaQsSGm4w6AUmRWYZwwl9glxP&index=28)
+# [Secret History #27: Empire of Evil](https://www.youtube.com/watch?v=ZPrecJHUOUs)
 
 The jews are a construct and tool of Empire. Empire (transnational capital) gets the profit, jews get the blame.
 

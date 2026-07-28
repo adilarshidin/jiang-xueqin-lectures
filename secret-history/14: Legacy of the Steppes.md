@@ -1,4 +1,4 @@
-# [Secret History #14: Legacy of the Steppes](https://www.youtube.com/watch?v=JpTI2gFYWrU&list=PLREQ8S3NPaQsSGm4w6AUmRWYZwwl9glxP&index=15)
+# [Secret History #14: Legacy of the Steppes](https://www.youtube.com/watch?v=JpTI2gFYWrU)
 
 ## What is being taught
 

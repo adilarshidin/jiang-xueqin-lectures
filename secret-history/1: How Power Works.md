@@ -1,4 +1,4 @@
-# [Secret History #1: How Power Works](https://www.youtube.com/watch?v=ajFXykT9Joo&list=PLREQ8S3NPaQsSGm4w6AUmRWYZwwl9glxP&index=1&t=155s)
+# [Secret History #1: How Power Works](https://www.youtube.com/watch?v=ajFXykT9Joo)
 
 ## Immanuel Kant
 

@@ -1,4 +1,4 @@
-# [Secret History #18: Thus Spoke Zarathustra](https://www.youtube.com/watch?v=dELEdxh0ceg&list=PLREQ8S3NPaQsSGm4w6AUmRWYZwwl9glxP&index=19&t=1s)
+# [Secret History #18: Thus Spoke Zarathustra](https://www.youtube.com/watch?v=dELEdxh0ceg)
 
 ## Overview
 

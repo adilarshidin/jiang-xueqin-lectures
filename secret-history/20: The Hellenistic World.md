@@ -1,4 +1,4 @@
-# [Secret History #20: The Hellenistic World](https://www.youtube.com/watch?v=z0AwFin83lo&list=PLREQ8S3NPaQsSGm4w6AUmRWYZwwl9glxP&index=21&t=2s)
+# [Secret History #20: The Hellenistic World](https://www.youtube.com/watch?v=z0AwFin83lo)
 
 ## Recap
 

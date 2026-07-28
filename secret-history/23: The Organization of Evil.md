@@ -1,4 +1,4 @@
-# [Secret History #23: The Organization of Evil](https://www.youtube.com/watch?v=6XGAc_OqCbU&list=PLREQ8S3NPaQsSGm4w6AUmRWYZwwl9glxP&index=24)
+# [Secret History #23: The Organization of Evil](https://www.youtube.com/watch?v=6XGAc_OqCbU)
 
 ## Paul
 

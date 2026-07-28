@@ -1,4 +1,4 @@
-# [Secret History #10: The Conspiracy of Evil](https://www.youtube.com/watch?v=ihh1fdW4-cA&list=PLREQ8S3NPaQsSGm4w6AUmRWYZwwl9glxP&index=11&t=1s)
+# [Secret History #10: The Conspiracy of Evil](https://www.youtube.com/watch?v=ihh1fdW4-cA)
 
 ## Moon landing
 

@@ -1,4 +1,4 @@
-# [Secret History #24: Empire of Church](https://www.youtube.com/watch?v=TEdVhyE8pO0&list=PLREQ8S3NPaQsSGm4w6AUmRWYZwwl9glxP&index=25)
+# [Secret History #24: Empire of Church](https://www.youtube.com/watch?v=TEdVhyE8pO0)
 
 ## Overview
 

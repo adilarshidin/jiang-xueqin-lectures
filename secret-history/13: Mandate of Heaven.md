@@ -1,4 +1,4 @@
-# [Secret History #13: Mandate of Heaven](https://www.youtube.com/watch?v=FJF8oD_5c_w&list=PLREQ8S3NPaQsSGm4w6AUmRWYZwwl9glxP&index=14)
+# [Secret History #13: Mandate of Heaven](https://www.youtube.com/watch?v=FJF8oD_5c_w)
 
 ## Civilization
 

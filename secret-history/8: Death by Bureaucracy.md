@@ -1,4 +1,4 @@
-# [Secret History #8: Death by Bureaucracy](https://www.youtube.com/watch?v=hk_yhi3-prw&list=PLREQ8S3NPaQsSGm4w6AUmRWYZwwl9glxP&index=9)
+# [Secret History #8: Death by Bureaucracy](https://www.youtube.com/watch?v=hk_yhi3-prw)
 
 * Yale students and Nicholas Kristachis. The students stalk the professor and treat him with contempt.
 * Yale university students protest halloween costume email. The girl shouts that professors job is to make them feel comfortable.

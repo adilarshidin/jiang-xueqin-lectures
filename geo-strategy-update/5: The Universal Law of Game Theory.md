@@ -1,4 +1,4 @@
-# [Geo-Strategy Update #5: The Universal Law of Game Theory](https://www.youtube.com/watch?v=5I2VPYPJJ68&list=PLREQ8S3NPaQteAcAe8HjiFypAhnUiLbyu&index=5)
+# [Geo-Strategy Update #5: The Universal Law of Game Theory](https://www.youtube.com/watch?v=5I2VPYPJJ68)
 
 In all the games the groups that win them follow the formula:
 

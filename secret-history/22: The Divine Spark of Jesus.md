@@ -1,4 +1,4 @@
-# [Secret History #22: The Divine Spark of Jesus](https://www.youtube.com/watch?v=pp0E1gb80WQ&list=PLREQ8S3NPaQsSGm4w6AUmRWYZwwl9glxP&index=23)
+# [Secret History #22: The Divine Spark of Jesus](https://www.youtube.com/watch?v=pp0E1gb80WQ)
 
 ## Christianity
 

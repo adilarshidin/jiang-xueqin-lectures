@@ -1,4 +1,4 @@
-# [Secret History #19: Dawn of the Jews](https://www.youtube.com/watch?v=3t0MeVBD24I&list=PLREQ8S3NPaQsSGm4w6AUmRWYZwwl9glxP&index=20)
+# [Secret History #19: Dawn of the Jews](https://www.youtube.com/watch?v=3t0MeVBD24I)
 
 ## Predictive history tools
 

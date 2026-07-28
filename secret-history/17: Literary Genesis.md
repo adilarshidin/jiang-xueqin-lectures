@@ -1,4 +1,4 @@
-# [Secret History #17: Literary Genesis](https://www.youtube.com/watch?v=PlMNq44tBG0&list=PLREQ8S3NPaQsSGm4w6AUmRWYZwwl9glxP&index=18&t=1s)
+# [Secret History #17: Literary Genesis](https://www.youtube.com/watch?v=PlMNq44tBG0)
 
 ## Context
 

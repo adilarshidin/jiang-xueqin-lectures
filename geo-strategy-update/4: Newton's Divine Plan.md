@@ -1,4 +1,4 @@
-# [Geo-Strategy Update #4: Newton's Divine Plan](https://www.youtube.com/watch?v=Kw-TiN6dEcM&list=PLREQ8S3NPaQteAcAe8HjiFypAhnUiLbyu&index=4)
+# [Geo-Strategy Update #4: Newton's Divine Plan](https://www.youtube.com/watch?v=Kw-TiN6dEcM)
 
 Pre-millenial dispensasionalism. Missianic age 1000 years of rule of Jesus. History is divided in stages where the relations between humans and God are different. We are in the final one and certain steps need to be made:
 

@@ -1,4 +1,4 @@
-# [Secret History #26: Faith of Evil](https://www.youtube.com/watch?v=kULUM_eB8KI&list=PLREQ8S3NPaQsSGm4w6AUmRWYZwwl9glxP&index=27)
+# [Secret History #26: Faith of Evil](https://www.youtube.com/watch?v=kULUM_eB8KI)
 
 ## Overview
 

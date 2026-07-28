@@ -1,4 +1,4 @@
-# [Secret History #12: Heaven on Earth](https://www.youtube.com/watch?v=VtnRA-GNKM8&list=PLREQ8S3NPaQsSGm4w6AUmRWYZwwl9glxP&index=13)
+# [Secret History #12: Heaven on Earth](https://www.youtube.com/watch?v=VtnRA-GNKM8)
 
 ## Building wonders is not possible today
 

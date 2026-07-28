@@ -1,4 +1,4 @@
-# [Secret History #25: Capital of Evil](https://www.youtube.com/watch?v=B5FtHagng8c&list=PLREQ8S3NPaQsSGm4w6AUmRWYZwwl9glxP&index=26&t=3s)
+# [Secret History #25: Capital of Evil](https://www.youtube.com/watch?v=B5FtHagng8c)
 
 ## Definition
 

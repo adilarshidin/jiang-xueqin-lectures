@@ -1,4 +1,4 @@
-# [Geo-Strategy Update #7: When Eschatologies Converge](https://www.youtube.com/watch?v=YQ-xg1nIbMs&list=PLREQ8S3NPaQteAcAe8HjiFypAhnUiLbyu&index=7)
+# [Geo-Strategy Update #7: When Eschatologies Converge](https://www.youtube.com/watch?v=YQ-xg1nIbMs)
 
 Eschatologies drive geo-politics.
 

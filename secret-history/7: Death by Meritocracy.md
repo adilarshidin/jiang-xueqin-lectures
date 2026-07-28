@@ -1,4 +1,4 @@
-# [Secret History #7: Death by Meritocracy](https://www.youtube.com/watch?v=JU_8fJjtGxA&list=PLREQ8S3NPaQsSGm4w6AUmRWYZwwl9glxP&index=8)
+# [Secret History #7: Death by Meritocracy](https://www.youtube.com/watch?v=JU_8fJjtGxA)
 
 Idea - people should succeed based on their abilities and skills.
 

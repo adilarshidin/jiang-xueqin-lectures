@@ -1,4 +1,4 @@
-# [Secret History #11: Dawn of the Human Imagination](https://www.youtube.com/watch?v=LvHsg5qtDs8&list=PLREQ8S3NPaQsSGm4w6AUmRWYZwwl9glxP&index=12)
+# [Secret History #11: Dawn of the Human Imagination](https://www.youtube.com/watch?v=LvHsg5qtDs8)
 
 ## Evolution
 

@@ -1,4 +1,4 @@
-# [Game Theory #28: Predictive History](https://www.youtube.com/watch?v=dja6dkCfngE&t=2929s)
+# [Game Theory #28: Predictive History](https://www.youtube.com/watch?v=dja6dkCfngE)
 
 ## Why did US attack Iran
 

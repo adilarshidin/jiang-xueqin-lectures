@@ -1,4 +1,4 @@
-# [Secret History #15: Capital and the Bronze Age Collapse](https://www.youtube.com/watch?v=rkt0HQOogHE&list=PLREQ8S3NPaQsSGm4w6AUmRWYZwwl9glxP&index=16)
+# [Secret History #15: Capital and the Bronze Age Collapse](https://www.youtube.com/watch?v=rkt0HQOogHE)
 
 Bronze = tin + copper. Tin is scattered all around the world, more trade routes are needed. These points would become cities themselves. The world is now globalized.
 

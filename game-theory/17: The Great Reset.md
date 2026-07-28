@@ -1,4 +1,4 @@
-# [Game Theory #17: The Great Reset](https://www.youtube.com/watch?v=VbowBTJWKBo&t=14s)
+# [Game Theory #17: The Great Reset](https://www.youtube.com/watch?v=VbowBTJWKBo)
 
 ## Theory
 

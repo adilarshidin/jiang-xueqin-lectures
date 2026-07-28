@@ -1,6 +1,6 @@
 # [Secret History #5: The Birth of Evil](https://www.youtube.com/watch?v=EgGfQdv_rPc)
 
-## Simplified religion development stages of the western world.
+## Simplified religion development stages of the western world
 
 1. Mother Goddess. Agricultural. Problems: crops need to be good and harvested in time, a lot of children need to be to work the fields.
 

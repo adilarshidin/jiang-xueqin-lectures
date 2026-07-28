@@ -1,4 +1,4 @@
-# [Secret History #END: Pax Judaica](https://www.youtube.com/watch?v=WFWizN3QoPg&list=PLREQ8S3NPaQsSGm4w6AUmRWYZwwl9glxP&index=29)
+# [Secret History #END: Pax Judaica](https://www.youtube.com/watch?v=WFWizN3QoPg)
 
 ## Signs of truth
 

@@ -1,4 +1,4 @@
-# [Geo-Strategy Update #6: Is Putin the Ubermensch?](https://www.youtube.com/watch?v=ZgvAHZqaawA&list=PLREQ8S3NPaQteAcAe8HjiFypAhnUiLbyu&index=6&t=57s)
+# [Geo-Strategy Update #6: Is Putin the Ubermensch?](https://www.youtube.com/watch?v=ZgvAHZqaawA)
 
 If Ukraine was left to fight on its own:
 

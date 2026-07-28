@@ -1,4 +1,4 @@
-# [Secret History #9: The Theory of Everything](https://www.youtube.com/watch?v=9MURGjjG4aA&list=PLREQ8S3NPaQsSGm4w6AUmRWYZwwl9glxP&index=10)
+# [Secret History #9: The Theory of Everything](https://www.youtube.com/watch?v=9MURGjjG4aA)
 
 ## Science
 

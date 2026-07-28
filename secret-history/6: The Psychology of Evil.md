@@ -1,4 +1,4 @@
-# [Secret History #6: The Psychology of Evil](https://www.youtube.com/watch?v=6PdfD44DkqA&list=PLREQ8S3NPaQsSGm4w6AUmRWYZwwl9glxP&index=7)
+# [Secret History #6: The Psychology of Evil](https://www.youtube.com/watch?v=6PdfD44DkqA)
 
 ## First civilizations
 

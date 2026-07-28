@@ -1,4 +1,4 @@
-# [Geo-Strategy#2: Christian Zionism and the Middle East Conflict](https://www.youtube.com/watch?v=lkKrZq4YdqY)
+# [Geo-Strategy #2: Christian Zionism and the Middle East Conflict](https://www.youtube.com/watch?v=lkKrZq4YdqY)
 
 Reasons US will invade Iran: pressure from Israel and Saudi Arabia, necessity to maintain empire, Israel lobby.
 

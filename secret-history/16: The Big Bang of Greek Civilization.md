@@ -1,4 +1,4 @@
-# [Secret History #16: The Big Bang of Greek Civilization](https://www.youtube.com/watch?v=4ehovUNrSrw&list=PLREQ8S3NPaQsSGm4w6AUmRWYZwwl9glxP&index=17)
+# [Secret History #16: The Big Bang of Greek Civilization](https://www.youtube.com/watch?v=4ehovUNrSrw)
 
 ## Recap
 

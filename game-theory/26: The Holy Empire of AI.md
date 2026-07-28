@@ -1,4 +1,4 @@
-# [Game Theory #26: The Holy Empire of AI](https://www.youtube.com/watch?v=RG1clZlrfOo&t=4s)
+# [Game Theory #26: The Holy Empire of AI](https://www.youtube.com/watch?v=RG1clZlrfOo)
 
 ## Theory
 
