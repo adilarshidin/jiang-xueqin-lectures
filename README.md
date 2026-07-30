@@ -11,3 +11,5 @@ Some lections are not included (for example geo-strategy 5-7) because they focus
 ## Note on other materials
 
 **other** directory contains compendiums from other sources.
+
+### Discontinued due to moving to Obsidian
